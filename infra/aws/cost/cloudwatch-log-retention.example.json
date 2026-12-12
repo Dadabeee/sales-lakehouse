@@ -1,0 +1,16 @@
+{
+  "log_groups": [
+    {
+      "name": "/sales-analytics/airflow",
+      "retention_days": 90
+    },
+    {
+      "name": "/sales-analytics/spark",
+      "retention_days": 90
+    },
+    {
+      "name": "/sales-analytics/security-audit",
+      "retention_days": 365
+    }
+  ]
+}
